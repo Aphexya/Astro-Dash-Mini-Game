@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astro Dash — Bukti Tindakan Mini-Game 2D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Astro Dash</h1>
+        <p class="subtitle">Prototipe Mini-Game 2D — Bukti Tindakan “Satu Insight Webinar, Satu Langkah Karier”</p>
+      </div>
+      <span id="stateBadge" class="badge">START</span>
+    </header>
+
+    <section class="hud" aria-label="Status Permainan">
+      <div class="stat"><span>Skor</span><strong id="scoreVal">0</strong></div>
+      <div class="stat"><span>Rekor</span><strong id="highScoreVal">0</strong></div>
+      <div class="stat"><span>Nyawa</span><strong id="livesVal">3</strong></div>
+      <div class="stat"><span>Level</span><strong id="levelVal">1</strong></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="640" height="420"></canvas>
+    </div>
+
+    <footer class="controls">
+      <div class="keys">
+        <span>Gerak: <kbd>WASD</kbd> / <kbd>Panah</kbd> / Drag Sentuh</span>
+        <span>Jeda: <kbd>Space</kbd> / <kbd>P</kbd></span>
+      </div>
+      <div class="buttons">
+        <button id="btnStart" type="button">Mulai / Ulang</button>
+        <button id="btnPause" type="button">Jeda</button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="logic.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
